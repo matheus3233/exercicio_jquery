@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="card">
+            <header class="card-header">
+                <h1>Lista de Tarefas</h1>
+            </header>
+
+            <div class="card-body">
+                <form id="form-tarefa">
+                    <input
+                        type="text"
+                        id="nome-tarefa"
+                        placeholder="Descrição da nova tarefa"
+                        required
+                    >
+                    <button type="submit">Adicionar tarefa</button>
+                </form>
+
+                <ul id="lista-tarefas"></ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>
+                Atividade do curso de programação Full Stack Python da EBAC.<br>
+                Github: <a href="#" target="_blank">Matheus Almeida</a>.<br>
+                © 2025.
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="./main.js"></script>
+</body>
+</html>
